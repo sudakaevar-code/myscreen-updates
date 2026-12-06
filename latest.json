@@ -1,7 +1,7 @@
 {
-  "build" : 8,
-  "sha256" : "70bdaac01fdbcb9c5ea1e69d9684e77a1b6fb8b067bf54f0994d2379b70dfa5e",
-  "signature" : "QqWEYWgPE29+QuyEKldq0U5hsr2J1hjCzl26infPS55P9SgLgXdW\/nxQ0YqNQ1IoEp1DSlpv5Lb1XD4CgdHPBA==",
-  "url" : "MyScreen-0.8.zip",
-  "version" : "0.8"
+  "build" : 9,
+  "sha256" : "d856c5128ee667a925f5698f218fb4726cf10736b5185b489b9d28d559ea3d58",
+  "signature" : "evuRE\/fAUndqZGwbsdo2cWTt3cZh6wLZBiF36JjcRQq3DytyE0zYnbrb7aG1zwK\/TIR0S8eeo+ewZp5+\/VB0Ag==",
+  "url" : "MyScreen-0.9.zip",
+  "version" : "0.9"
 }
